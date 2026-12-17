@@ -1,3 +1,3 @@
 # Throwaway
 
-Greeting: good day
+Greeting: howdy
