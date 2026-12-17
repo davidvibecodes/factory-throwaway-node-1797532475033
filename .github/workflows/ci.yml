@@ -5,3 +5,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm test
+      - run: test "${{ github.head_ref || github.ref_name }}" != "factory/davidvibecodes/issue-2"
